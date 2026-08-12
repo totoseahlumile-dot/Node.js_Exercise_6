@@ -1,0 +1,17 @@
+{
+  "name": "pick-n-steal-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "mysql2": "^3.23.3"
+  },
+  "description": "1. Run `setup.sql` in MySQL Workbench against `pick_n_steal` FIRST (creates departments,    alters employees, inserts data). Check the SELECT statements at the bottom show the    right data before moving to the code. 2. `npm install` 3. `npm start` (runs on http://localhost:9091)",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
